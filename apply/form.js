@@ -14,8 +14,7 @@ var S = [
  { t: "Your results", q: [
   { id: "tracker", l: "Which tracker do you use?", m: 1, o: ["PokerTracker 4", "Hand2Note", "Holdem Manager 3", "Other", "None"], r: 1 },
   { id: "cev", l: "Chip EV per game", half: 1 }, { id: "profit", l: "Profit, last 12 months", half: 1 },
-  { id: "files", l: "Screenshot of your last 12 months", h: "Your graph from SharkScope or your tracker. Up to 3 pictures, 8 MB each.", f: 1 },
-  { id: "scope", l: "Can we see your results on SharkScope?", o: ["Yes, I'm opted in", "No, but I can do it", "I don't know"], r: 1 },
+  { id: "files", l: "Screenshot of your last 12 months", h: "The graph from your tracker. Up to 3 pictures, 8 MB each.", f: 1 },
   { id: "downswing", l: "What was your worst downswing, and how did you deal with it?", a: 1, r: 1 },
   { id: "study", l: "Hours per month you study", o: ["I don't study much yet", "1-5", "5-20", "More than 20"], r: 1 }, { id: "studyhow", l: "How do you study?", a: 1 } ] },
  { t: "Your situation", q: [
