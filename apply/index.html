@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apply - Misery Poker</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.png">
+<meta property="og:title" content="Apply for staking - Misery Poker">
+<meta property="og:image" content="https://miserypoker.com/discord/share.png">
+<meta property="og:url" content="https://miserypoker.com/apply">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--gold:#e8c25a;--line:#5c4320;--ink:#f0e2c2;--soft:#c0a676;--red:#b3261a}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:radial-gradient(900px 620px at 50% 0,#3a0f0a 0,#160806 48%,#080706 100%) no-repeat #080706;color:var(--ink);font:18px/1.5 "Segoe UI",system-ui,Arial,sans-serif;padding:28px 16px 64px}
+header{text-align:center;max-width:640px;margin:0 auto 26px}header img{width:150px;height:auto}
+h1{font:800 clamp(34px,7vw,54px)/1.02 Georgia,serif;text-transform:uppercase;margin:14px 0 10px;text-wrap:balance}
+header p{margin:0;color:#d9bd85}
+#card{position:relative;max-width:760px;margin:0 auto;padding:46px 46px 40px;background:linear-gradient(#17100a,#100b07);border:2px solid var(--gold);border-radius:14px;box-shadow:0 0 0 7px #0b0806,0 0 0 8px var(--line),0 24px 70px #000;scroll-margin-top:22px}
+#card:before{content:"";position:absolute;inset:9px;border:1px solid var(--line);border-radius:8px;pointer-events:none}
+.c{position:absolute;width:34px;height:34px;line-height:32px;text-align:center;background:#100b07;border:1px solid var(--gold);border-radius:50%;font-size:19px;color:var(--gold)}.c.r{color:#e0483a}
+.c:nth-of-type(1){left:-10px;top:-10px}.c:nth-of-type(2){right:-10px;top:-10px}.c:nth-of-type(3){left:-10px;bottom:-10px}.c:nth-of-type(4){right:-10px;bottom:-10px}
+#steps{list-style:none;display:flex;gap:8px;padding:0;margin:0 0 26px}#steps li{flex:1;font-size:14px;color:#a08a62}#steps i{display:block;height:5px;border-radius:3px;background:#2c2216;margin-bottom:7px}#steps .on i,#steps .done i{background:var(--gold)}#steps .on{color:var(--ink);font-weight:600}
+#count{font-size:15px;color:var(--soft)}h2{font:700 32px/1.15 Georgia,serif;margin:2px 0 22px;outline:0}
+#fields{display:grid;grid-template-columns:1fr 1fr;gap:24px 20px;align-items:start}.q{grid-column:1/3;display:flex;flex-direction:column;min-width:0}.half{grid-column:auto}
+.l{font-weight:600}.l em{font-style:normal;font-weight:400;font-size:14px;color:#a08a62}.h{font-size:15px;color:var(--soft)}
+input[type=text],input[type=email],input[type=number],textarea{width:100%;margin-top:8px;padding:12px 14px;font:inherit;color:#fff;background:#080706;border:1px solid var(--line);border-radius:8px}textarea{resize:vertical;min-height:96px}
+input:focus-visible,textarea:focus-visible,button:focus-visible,.opt input:focus-visible+span,.drop input:focus-visible+span{outline:3px solid #ffd055;outline-offset:2px}
+.opts{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.opt{position:relative}.opt input,.drop input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.opt span,.drop span{display:block;padding:10px 16px;border:1px solid var(--line);border-radius:8px;background:#080706}.opt:hover span,.drop:hover span{border-color:var(--gold)}.opt input:checked+span{background:var(--gold);border-color:var(--gold);color:#140d05;font-weight:600}
+.drop{position:relative;margin-top:10px}.drop span{border-style:dashed;text-align:center;padding:20px;color:var(--gold)}.pics{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.pics button{position:relative;padding:0;border:1px solid var(--line);border-radius:8px;background:#080706;color:#fff;font-size:20px;overflow:hidden;cursor:pointer}.pics img{display:block;width:130px;height:84px;object-fit:cover}
+.ok{display:flex;gap:12px;align-items:flex-start}.ok input{width:24px;height:24px;flex:none;margin:2px 0 0;accent-color:var(--gold)}
+.err{color:#ff8d7d;font-size:15px}.err:not(:empty){margin-top:6px}.bad input,.bad textarea,.bad .opt span{border-color:#e0483a}
+.nav{display:flex;justify-content:space-between;gap:14px;margin-top:34px}.nav button{font:600 18px "Segoe UI",Arial;padding:14px 28px;border-radius:8px;cursor:pointer;border:1px solid var(--line);background:none;color:var(--ink)}#next{margin-left:auto;background:var(--red);border-color:var(--red);color:#fff}#next:hover{background:#cf3022}#next:disabled{opacity:.6}
+#end{text-align:center}#end>img{width:150px;border-radius:50%}#test{text-align:left;margin-top:28px;border-top:1px solid var(--line);padding-top:18px}dt{color:var(--soft);font-size:15px;margin-top:12px}dd{margin:0;overflow-wrap:anywhere;white-space:pre-wrap}
+@media(max-width:600px){#card{padding:34px 24px 30px;margin:0 6px}.half{grid-column:1/3}#steps span{display:none}.nav button{padding:14px 20px}}
+@media(prefers-reduced-motion:no-preference){.opt span,.nav button{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<header><img src="/logo.webp" alt="Misery Poker"><h1>Apply for staking</h1><p>Five short steps. We read every application and answer you on Discord.</p></header>
+<main id="card"><b class="c" aria-hidden="true">&#9824;&#xFE0E;</b><b class="c r" aria-hidden="true">&#9829;&#xFE0E;</b><b class="c r" aria-hidden="true">&#9830;&#xFE0E;</b><b class="c" aria-hidden="true">&#9827;&#xFE0E;</b>
+<ol id="steps"></ol>
+<form id="form" novalidate><div id="count"></div><h2 tabindex="-1"></h2><div id="fields"></div>
+<input id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<p id="fail" class="err" hidden>That didn't go through. Your answers are still here, please try again.</p>
+<div class="nav"><button type="button" id="back">Back</button><button id="next">Next</button></div></form>
+<section id="end" hidden><img src="king.webp" alt=""><h2>Application received</h2><p>Thanks. We look at it and write to you on Discord.</p><div id="test" hidden></div></section>
+</main>
+<script src="form.js"></script>
+</body>
+</html>
