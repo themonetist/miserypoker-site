@@ -26,7 +26,7 @@ var S = [
   { id: "vouch", l: "Who in poker can vouch for you?" } ] },
  { t: "Your goals", q: [
   { id: "want", l: "What are you looking for?", o: ["Staking with coaching", "Coaching with my own bankroll", "Open to both", "Not sure yet"], r: 1 },
-  { id: "target", l: "Which buy-ins do you want to play?" }, { id: "journey", l: "Where did you start, where are you now, and what holds you back?", a: 1, r: 1 },
+  { id: "target", l: "Which buy-ins do you want to play?" }, { id: "journey", l: "What do you need the most help with?", a: 1, r: 1 },
   { id: "success", l: "Where do you want to be in 12 months?", a: 1, r: 1 }, { id: "whyus", l: "Why Misery Poker?", a: 1 },
   { id: "heard", l: "How did you find us?", o: ["Twitch", "Discord", "YouTube", "Instagram / TikTok / X", "Google", "AI chat", "Friend or player"], r: 1 }, { id: "ref", l: "Who sent you?", when: ["heard", "Friend"] },
   { id: "more", l: "Anything else we should know?", a: 1 },
